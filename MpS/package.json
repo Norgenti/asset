@@ -1,0 +1,9 @@
+{
+  "name": "iptv-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Eigen IPTV-speler-server: zet films, series en live tv om naar HLS voor de Media Bibliotheek",
+  "main": "src/server.js",
+  "scripts": { "start": "node src/server.js" },
+  "engines": { "node": ">=20" }
+}
